@@ -24,15 +24,18 @@ add_ssffTrackDefinition(emuDBhandle = Name_of_DB, # change as needed
 
 ## Making Tracks visible in the Emu WebApp
 
-In order to make the F0 track visible once it has been added to the database we need to edit the perspectives.
+The way to make the formant track visible once it has been added to the database is a two stage process
+
+1. First we need to edit the perspectives.
 
 ```{r}
 list_perspectives(test_DB)  # Check the perspectives already in the db (usually just `default`).
 ```
 
-We will add the signals to the default perspective:
+2. Then We will add the signals to the default perspective:
   
-  ```
+```
+
 set_signalCanvasesOrder(emuDBhandle = Name_of_DB, # change as needed
                         perspectiveName = "default",
                         order = c("OSCI","SPEC"))
@@ -41,6 +44,7 @@ set_signalCanvasesOrder(emuDBhandle = Name_of_DB, # change as needed
 We then set the level (annotation tier) that we would like to include with the perspective (I have just added a single tier/level called `etic` in the example below). 
 
 ```{r}
+
 set_levelCanvasesOrder(emuDBhandle = Name_of_DB, 
                        perspectiveName = "default", 
                        order = c("level1")) # this will be a level already in the database
