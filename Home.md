@@ -1,4 +1,4 @@
-Welcome to the EmuRSummerSchool wiki!
+Welcome to the EmuR Summer School Workshop wiki!
 
 This will be editable by anyone and we can add as much or as little as we like. This is public for the moment, but if we feel it is useful.
 
