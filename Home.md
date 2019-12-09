@@ -24,3 +24,4 @@ library(emuR)
 
 ### Creating Signal Files
 
+[Adding F0 to an existing Emu Database](https://github.com/Hywel-Stoakes/EmuRSummerSchool/wiki/Adding-Fundamental-Frequency-(F0)-to-an-EmuDB)
