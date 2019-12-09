@@ -202,4 +202,4 @@ where:
 - superlevelName, is the name of the highest tier (usually utterance) 
 - sublevelName is the name of the tier that it attaces to (e.g. word)
 
-You have to do this process for all of the levels (I may need to give you a hand because there are some frustrating things about the procedure)
+You have to do this process for all of the levels (Please contact me or consult the [Emu SDMS manual Section 7.2](https://ips-lmu.github.io/The-EMU-SDMS-Manual/chap-sigDataExtr.html))
