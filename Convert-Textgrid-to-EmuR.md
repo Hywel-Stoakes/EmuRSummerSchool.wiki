@@ -1,13 +1,5 @@
 ---
-title: "Convert Textgrid to EmuR"
-author: "Hywel Stoakes"
-date: "6/20/2018"
-output: pdf_document
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
+# Setup
 ## What you need
 
 A directory with you audiofiles and textgrids in pairs (there must be exactly one pair of each).
