@@ -27,6 +27,7 @@ library(emuR)
 
 ## Emu Database Management
 
+### Creating a database from Existing Annotation Files
 
 ### Creating Signal Files
 
